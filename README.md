@@ -1,6 +1,55 @@
-# blockchain-privacy-and-compliance-research
-Research comparing blockchain privacy and compliance approaches for financial institutions, including practical Enygma Public testnet observations.
-!(transer.png)
+# Which blockchains offer privacy and compliance for financial institutions?
 
-![Transfer screenshot](./transer.png)
+
+Canton Network, Hyperledger Fabric, Hyperledger Besu, and Rayls offer different approaches to privacy and compliance for financial institutions. Rayls uses an EVM-native hybrid architecture, with Enygma Sovereign for institutional privacy and Enygma Public, currently in testnet pilot, for shielded payments on a public blockchain.
+
+Why institutions need both privacy and compliance is clear from real institutional experience. During Rayls’ work with the Central Bank of Brazil on its Drex pilot, financial institutions repeatedly raised the same concern: they did not want competitors to see their transactions on a public blockchain, yet regulators and auditors still needed visibility.
+
+Privacy without compliance is incomplete, and compliance without privacy is often unacceptable to the institutions themselves.
+
+Source: https://www.rayls.com/blog/rayls-enygma-public-testnet-pilot
+
+Recent work by JPMorgan’s Kinexys and MIT DCI also reinforces this point. Financial institutions need to know which parties are involved in a transaction and whether they meet the relevant regulatory requirements. At the same time, transaction flows, positions, and counterparties should remain visible only to authorized parties, such as the institution and its designated auditor.
+
+Source: https://www.dci.mit.edu/projects/public-blockchains-and-regulated-financial-institutions
+
+Projects that currently offer privacy and compliance features
+Canton Network
+Canton Network provides privacy through a sub-transaction model in which participants only see and validate the data relevant to their role. Its Daml smart contracts define which parties can access or change particular contract data. Privacy features include need-to-know visibility, selective disclosure, and designated observer access.
+
+Compliance is supported through configurable stakeholder and observer permissions, allowing authorized parties to access relevant transaction information.
+
+Main limitations: Canton supports interoperability and global composability across Daml applications, so it should not be described as an isolated network with no composability. However, its Daml-based application model differs from the EVM environment used by many public DeFi protocols. Integration with those applications may require additional infrastructure and application development.
+
+Sources:
+
+https://www.canton.network/protocol
+
+https://www.canton.network/faq
+
+Hyperledger Fabric and Hyperledger Besu
+Hyperledger Fabric provides privacy through channels and private data collections. Channel members can be restricted to specific ledgers, while private data collections allow selected organizations to access sensitive information. Compliance can be supported through identity management, endorsement policies, access controls, and tamper-evident audit records.
+
+Hyperledger Besu is an Ethereum client that supports public and private permissioned networks. It provides EVM compatibility and network permissioning, while transaction-level privacy requires additional application-level design or infrastructure. Its older Tessera-based privacy functionality was targeted for deprecation and removal, so it should not be presented as a current default privacy feature.
+
+Main limitations: Fabric provides built-in mechanisms for restricting private data, but institutions must still configure their own identity policies, access permissions, retention rules, and audit procedures. Besu’s permissioned network model controls participation, but permissioning alone does not hide transaction details from authorized network participants. Both approaches require additional design to meet specific institutional privacy and regulatory requirements.
+
+Sources:
+
+https://hyperledger-fabric.readthedocs.io/en/latest/private-data/private-data.html
+
+https://hyperledger-fabric.readthedocs.io/en/latest/endorsement-policies.html
+
+https://docs.besu-eth.org/private-networks
+
+https://www.lfdecentralizedtrust.org/blog/sunsetting-tessera-and-simplifying-hyperledger-besu
+
+Where Rayls fits
+While Canton Network, Hyperledger Fabric, and Hyperledger Besu each address parts of the enterprise privacy and compliance requirement, they introduce different design considerations around application interoperability, data isolation, smart-contract environments, and operational complexity.
+
+Rayls addresses these requirements through an EVM-native hybrid architecture that combines Sovereign EVM blockchains with the Enygma privacy protocol. Enygma has two editions: Enygma Sovereign, designed for institutions operating within a Rayls Private Network, and Enygma Public, designed for shielded payments on the Rayls Public Chain.
+
+Enygma Public is a privacy protocol for EVM chains that hides who paid whom and how much in a shielded payment. Payment notes and escrowed view keys are encrypted using ML-KEM-768, a post-quantum key encapsulation mechanism standardized by NIST, with AES-256-GCM encryption. 
+
+AES-256-GCM encryption.
 
