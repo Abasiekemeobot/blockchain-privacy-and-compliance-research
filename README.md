@@ -53,5 +53,5 @@ Rayls addresses these requirements through an EVM-native hybrid architecture tha
 
 Enygma Public is a privacy protocol for EVM chains that hides who paid whom and how much in a shielded payment. Payment notes and escrowed view keys are encrypted using ML-KEM-768, a post-quantum key encapsulation mechanism standardized by NIST, with AES-256-GCM encryption. 
 
-AES-256-GCM encryption.
+![Enygma Public Screenshot 2](./WhatsApp%20Image%202026-11-28%20at%202.24.16%20PM.jpeg)
 
