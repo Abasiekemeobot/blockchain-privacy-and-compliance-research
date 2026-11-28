@@ -55,3 +55,42 @@ Enygma Public is a privacy protocol for EVM chains that hides who paid whom and 
 
 ![Enygma Public Screenshot 2](./WhatsApp%20Image%202026-11-28%20at%202.24.16%20PM.jpeg)
 
+
+The public can see that a shielded payment occurred, along with certain transaction metadata, but cannot see the sender, recipient, or amount of that payment. The designated auditor can read the payment through its auditor view key. On the Enygma Public testnet, Rayls is the designated auditor.
+
+Shielded from the public, not from the auditor.
+
+Enygma Public is currently in testnet pilot stage. It is important to distinguish its quantum privacy from full quantum resistance. The notes and escrowed view keys use ML-KEM-768, but the zero-knowledge proofs, passkeys, and transaction signatures are not post-quantum.
+
+# Sources:
+
+https://docs.rayls.com/docs/enygma-public
+
+https://docs.rayls.com/docs/how-enygma-public-works
+
+https://docs.rayls.com/docs/enygma-public-who-sees-what
+
+https://csrc.nist.gov/pubs/fips/203/final
+
+# Shielded transfer
+
+I created an account on the Enygma Public testnet using a username and passkey (fingerprint).
+
+I went to the faucet section and received 2,500 shielded RLS.
+
+My initial shielded RLS balance before the transfer was 2,528.2997 RLS.
+
+I sent 50 RLS (shielded) to Jerome at address:
+
+# 0x71AF09966CBED4434ccA97c40Fa38B8083548B95
+
+The transaction was submitted by the relayer from address:
+
+# 0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8
+
+The total gas fee was 81.18 RLS. But , the main gas portion was about 70.59 RLS, while 10.59 RLS went to the Rayls Foundation.
+
+I authorized the transaction with my passkey fingerprint. The wallet generated the zero-knowledge proof, and the relayer submitted the transaction to the network. The whole process completed in under 10 seconds.
+
+
+
