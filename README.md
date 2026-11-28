@@ -25,7 +25,8 @@ Canton Network provides privacy through a sub-transaction model in which partici
 
 Compliance is supported through configurable stakeholder and observer permissions, allowing authorized parties to access relevant transaction information.
 
-Main limitations: Canton supports interoperability and global composability across Daml applications, so it should not be described as an isolated network with no composability. However, its Daml-based application model differs from the EVM environment used by many public DeFi protocols. Integration with those applications may require additional infrastructure and application development.
+# Main limitations:
+Canton supports interoperability and global composability across Daml applications, so it should not be described as an isolated network with no composability. However, its Daml-based application model differs from the EVM environment used by many public DeFi protocols. Integration with those applications may require additional infrastructure and application development.
 
 # Sources:
 
@@ -108,7 +109,8 @@ I authorized the transaction with my passkey fingerprint. The wallet generated t
 
 On the explorer, the shielded payment’s amount and recipient were not visible in the public transaction details I inspected. The relayer and gas-related information remained visible.
 
-# source link : https://testnet-explorer.rayls.com/tx/0x09f93db4ed1e730378fb9259dcb55d284a30418e0c026f03a7313d30480966ef
+# source link :
+https://testnet-explorer.rayls.com/tx/0x09f93db4ed1e730378fb9259dcb55d284a30418e0c026f03a7313d30480966ef
 
 # Public transfer
 
@@ -129,7 +131,8 @@ The transaction completed in under 10 seconds.
 
 On the explorer, the public transfer’s amount and participating addresses were visible.
 
-# source link : https://testnet-explorer.rayls.com/tx/0xb6939e0792a6f93c594550e765f7a3e554e2556e019324ff3978590228e4a2b7
+# source link : 
+https://testnet-explorer.rayls.com/tx/0xb6939e0792a6f93c594550e765f7a3e554e2556e019324ff3978590228e4a2b7
 
 # Shielded vs public transfer comparison
 
