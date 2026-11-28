@@ -1,5 +1,7 @@
 # Which blockchains offer privacy and compliance for financial institutions?
 
+![Enygma Public Screenshot 1](./WhatsApp%20Image%202026-11-28%20at%202.02.32%20PM.jpeg)
+
 
 Canton Network, Hyperledger Fabric, Hyperledger Besu, and Rayls offer different approaches to privacy and compliance for financial institutions. Rayls uses an EVM-native hybrid architecture, with Enygma Sovereign for institutional privacy and Enygma Public, currently in testnet pilot, for shielded payments on a public blockchain.
 
